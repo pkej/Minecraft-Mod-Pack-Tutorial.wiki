@@ -7,5 +7,5 @@ Having two mod packs will make both the server and client more efficient as they
 We have to create some stringent processes to make this work, outlined here.
 
 1. [Minecraft Launcher](https://github.com/pkej/Minecraft-Mod-Pack-Tutorial/wiki/Minecraft-Launcher) for Client testing
-2. Multiple servers for Server testing
+2. [Multiple servers for Server testing](https://github.com/pkej/Minecraft-Mod-Pack-Tutorial/wiki/Multiple-Servers.)
 3. Documentation
