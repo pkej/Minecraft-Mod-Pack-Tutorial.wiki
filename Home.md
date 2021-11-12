@@ -1,0 +1,11 @@
+Welcome to the Minecraft-Mod-Pack-Tutorial wiki!
+
+The process for creating a successful mod pack is straightforward. Successful in this context means we have separate archives for the server containing server-side only mods and both-sides mods, an archive for the users, and a client mod pack, containing client-side only mods plus the both-sides mods.
+
+Having two mod packs will make both the server and client more efficient as they don't have to load mods that aren't meant for them.
+
+We have to create some stringent processes to make this work, outlined here.
+
+1. Minecraft Launcher for Client testing
+2. Multiple servers for Server testing
+3. Documentation
