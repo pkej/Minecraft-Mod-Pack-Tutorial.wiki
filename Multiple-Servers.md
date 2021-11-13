@@ -15,12 +15,3 @@ This server should have all the server-only mods and server-client mods installe
 
 ### E - Distribution
 This is where you have your finished mod pack for distribution.
-
-### Optional
-You’d probably want to add your servers to GitHub and create snapshots each time you’ve integrated new mods. 
-
-You should create branches for different situations. For example, you might have some quality-of-life mods you always want to use with any server. With different branches, you can create as many mixin-mod packs as you want, and then you can merge them into your main mod pack after sufficient testing.
-
-You should keep rigid documentation, at least a spreadsheet with all mods you've tested, which branch they all live in, and which mods you have rejected. 
-
-Often you'll discover that some mods have overlapping functionality, or that a larger mod has all the features of a smaller. Make sure to make a note of that in your spreadsheet.
