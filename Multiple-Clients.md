@@ -5,7 +5,7 @@ Before you let others test your mod pack you need to test it yourself. To do tha
 Some mods only live on the server. You should be able to connect a clean Minecraft install with the selected mod loader to this server. If you aren’t able to connect with vanilla Minecraft with mod loader only to your server you’ve installed a mod that isn’t server only on the server.
 
 ### B - Client Mods
-The first server should just be the mod loader of your choice and no mods on the server. You will use this to isolate and test client-side only mods. If your client is unable to connect to the server you’ve installed a mod that isn’t client-side only. 
+The first instance should just be the mod loader of your choice and no mods on the server. You will use this to isolate and test client-side only mods. If your client is unable to connect to the server you’ve installed a mod that isn’t client-side only. 
 
 ### C - Server-Client Mods
 Mods that have to be installed on both client and server should live here. A vanilla Minecraft installs with just the mod loader will not be able to connect to this. 
