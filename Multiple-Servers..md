@@ -7,11 +7,11 @@ The first server should just be the mod loader of your choice and no mods on the
 ### Server Side Mod Only
 Some mods only live on the server. You should be able to connect a clean Minecraft install with the selected mod loader to this server. If you aren’t able to connect with vanilla Minecraft with mod loader only to your server you’ve installed a mod that isn’t server only on the server. 
 
-### Both 
+### Server-Client Mods
 Mods that has to be installed on both client and server should live here. A vanilla Minecraft install with just the mod loader will not be able to connect to this. 
 
 ### Development Server
-This server should have all the mods from Server Side Only and Both installed. Here you’ll be able to connect a modded client using both Client Side Only Mods and Both Side mods and check the general performance of all parts together. 
+This server should have all the server-only mods and server-client mods installed. Here you’ll be able to connect a modded client using client-side only and server-client mods and check the general performance of all parts together. 
 
 ### Production Server
 This is where you and your friends enjoy the fruits of your labor. 
